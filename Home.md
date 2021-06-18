@@ -9,6 +9,28 @@
 * See at a glance what golden and valuable items you have for selling. No more scrolling through category to find the golden ones.
 
 ## Features
+### General
+* Moveable interface with saved positions
+* 
+*
+### Watchlist
+*
+*
+*
+### Stocklist
+* Open and close the stocklist
+* Anchor the socklist to the watchlist or unlock it and save individual positions
+*
+### Settings
+*
+*
+*
+
+### Keybindings
+*
+*
+
+### Chatcommands
 
 
 
