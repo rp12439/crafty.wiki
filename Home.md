@@ -10,40 +10,43 @@
 
 ## Features
 ### General
-* Moveable interface with saved positions
+* Moveable interface
 * Autoshow and -hide at vendor
 * Autoupdate of stockamounts (after loot, harvest, mail or vendor)
-* Manual update of stockamounts
+* Manually update the stockamounts
 * Open settings from interface
-* All settings and lists are saved
+* All settings, positions and lists are saved
 * Choose windowbackground transparency
 * Choose windowheight
-
+* Add materialitems from stocklist to watchlists with one mouseclick
 
 ### Watchlist
 * Switch between three watchlists
 * Automatic alphabetical sorting
 * Remove items from watchlist (just click on it)
 * Undo the last removed item
-* Move an item from one list to another
-* 
+* Move an item from one watchlist to another (via undo / remove and insert)
+* Open the stocklist
 
 ### Stocklist
-* Open and close the stocklist
-* Anchor the socklist to the watchlist or unlock it and save individual positions
-*
+* Close the stocklist
+* Anchor the stocklist to the watchlist or unlock it and save individual positions
+* Select from a huge number of crafting materials
+* Use the profession filter to quickly find the needed materials
+
 ### Settings
-*
-*
-*
+* Show or hide the watchlist
+* Show and hide the watchlist at vendor
+* Background transparency
+* Windowheight
 
 ### Keybindings
-*
-*
+* Show and hide the watchlist
+* Update the stockamounts
 
 ### Chatcommands
-
-
+* Show and hide the watchlist
+* Switch debugmode on and off
 
 ## Screenshots:
 
