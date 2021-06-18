@@ -11,12 +11,23 @@
 ## Features
 ### General
 * Moveable interface with saved positions
-* 
-*
+* Autoshow and -hide at vendor
+* Autoupdate of stockamounts (after loot, harvest, mail or vendor)
+* Manual update of stockamounts
+* Open settings from interface
+* All settings and lists are saved
+* Choose windowbackground transparency
+* Choose windowheight
+
+
 ### Watchlist
-*
-*
-*
+* Switch between three watchlists
+* Automatic alphabetical sorting
+* Remove items from watchlist (just click on it)
+* Undo the last removed item
+* Move an item from one list to another
+* 
+
 ### Stocklist
 * Open and close the stocklist
 * Anchor the socklist to the watchlist or unlock it and save individual positions
