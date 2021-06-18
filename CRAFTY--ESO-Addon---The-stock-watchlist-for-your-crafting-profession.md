@@ -13,7 +13,8 @@
 * Open settings from interface
 * All settings, positions and lists are saved
 * Choose windowbackground transparency
-* Choose windowheight
+* Option to choose overall windowheight
+* Autoheight for watchlist
 * Add materialitems from stocklist to watchlists with one mouseclick
 
 ### Watchlist
@@ -35,6 +36,7 @@
 * Show and hide the watchlist at vendor
 * Background transparency
 * Windowheight
+* Autoheight for watchlist
 
 ### Keybindings
 * Show and hide the watchlist
