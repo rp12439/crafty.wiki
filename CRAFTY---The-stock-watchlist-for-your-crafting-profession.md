@@ -1,7 +1,3 @@
-# CRAFTY - The stock watchlist for your crafting profession
-
-***
-
 ## Usecases
 
 * Keep track of your stock during a shopping session at your local vendor. You allways know what you need or what you will need. Be ahead of the next stockmaterial shortage. Without switching to your bag and leaving the vendor waiting for you.
