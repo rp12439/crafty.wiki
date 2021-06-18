@@ -1,4 +1,4 @@
-# CRAFTY ESO Addon The stock watchlist for your crafting profession
+# CRAFTY Stocklist - ESO Addon - The stock watchlist for your crafting profession
 
 ## Usecases
 
