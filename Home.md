@@ -1,5 +1,9 @@
 # CRAFTY Stocklist - ESO Addon - The stock watchlist for your crafting profession
 
+For more information please visit
+[ESOUI AddOn Crafty Stocklist](https://www.esoui.com/downloads/info3116-CRAFTYStocklist-Thestockwatchlistforyourcraftingprofession.html)
+
+
 ## Usecases
 
 * Keep track of your stock during a shopping session at your local vendor. You allways know what you need or what you will need. Be ahead of the next stockmaterial shortage. Without switching to your bag and leaving the vendor waiting for you.
@@ -47,11 +51,3 @@
 ### Chatcommands
 * Show and hide the watchlist
 * Switch debugmode on and off
-
-## Screenshots:
-
-![](http://imageserver.ocis-network.de/crafty/2021-06-18_16h55_25.png)
-![](http://imageserver.ocis-network.de/crafty/2021-06-18_16h58_33.png)
-![](http://imageserver.ocis-network.de/crafty/2021-06-18_16h54_19.png)
-![](http://imageserver.ocis-network.de/crafty/2021-06-18_19h46_22.png)
-![](http://imageserver.ocis-network.de/crafty/2021-06-18_20h48_12.png)
