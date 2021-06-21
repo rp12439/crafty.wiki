@@ -68,7 +68,21 @@
 1. Check if defaults are saved
 1. Set reverse default values
 1. ReloadUI
-1. Check if new values are saved
+1. Check if new values are saved (see below)
+1. Set Open on guildvendor to off
+1. Close after guildvendor must now be off and disabled
+1. Guildvendor watchlist must be disabeld
+1. Reverse this, Close after guildvendor stays off
+
+Defaults:
+* Show watchlist - ON
+* Open on guildvendor - OFF
+* Guildvendor watchlist - 1
+* Close after guildvendor - OFF
+* Autoheight watchlist - ON
+* Different watchlist positions - OFF
+* Background opacity - 0.5
+* Windowheight - 600
 
 ## Keybindings
 ***
