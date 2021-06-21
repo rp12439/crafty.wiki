@@ -120,11 +120,23 @@
 1. Check that watchlist closes
 1. Open watchlist with keybinding
 1. Check that watchlist 2 (your last manually selected one) opens
+1. Set setting close after guildvendor to off
+1. Set guildvendor watchlist to 1
 1. Set setting different watchlist positions to on
 1. Set positions of watchlists
 1. Reload ui
 1. Open guildvendor and perform tests from above
 1. Check if the positions of the watchlists are correct
+1. Select watchlist 2
+1. Close watchlist with close button
+1. Open guildvendor
+1. Check that watchlist 1 opens
+1. Close guildvendor
+1. Check that watchlist closes and watchlist does not show (because it was closed before manually)
+1. Open watchlist with keybinding
+1. Check that watchlist 2 opens
+
+
 
 ## Keybindings
 1. Test existing Keybindings
