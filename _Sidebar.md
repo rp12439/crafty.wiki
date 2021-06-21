@@ -1,4 +1,4 @@
-[https://github.com/rp12439/crafty/wiki/Testcases](Testcases)
+[Testcases](https://github.com/rp12439/crafty/wiki/Testcases)
 ***
 [ESOUI Wiki](https://wiki.esoui.com/Main_Page)
 
