@@ -82,6 +82,52 @@
 > * Background opacity - 0.5
 > * Windowheight - 600
 
+## Autoupdate
+1. Open watchlist and stocklist
+1. Transfer item from craftbag to inventory
+1. Check decreased amount in watchlist and stocklist
+1. Transfer complete amount of an item
+1. Item should be deleted from stocklist
+1. Itemamount in watchlist must be set to 0
+1. Retransfer item to craftbag
+1. Check increased amount in watchlist and stocklist
+1. Open mail with attachment
+1. Take attachment
+1. Check increased amount in watchlist and stocklist
+1. Harvest item
+1. Check increased amount in watchlist and stocklist
+
+## Guildvendor
+1. Set settings to default
+1. Go to guildvendor
+1. Open Watchlist 2
+1. Open guildvendor
+1. Check that watchlist 2 is still shown
+1. Close guildvendor
+1. Check that watchlist 2 is still shown
+1. Set setting open on guildvendor to on
+1. Set setting guildvendor watchlist to 1
+1. Open guildvendor
+1. Check that watchlist switches from 2 to 1
+1. Optional: postion watchlist 1 in suitable spot
+1. Close guildvendor
+1. Check that watchlist 1 switches to 2
+1. Set setting close after guildvendor to on
+1. Set setting guildvendor watchlist to 3
+1. Open guildvendor
+1. Check that watchlist switches to 3
+1. Close guildvendor
+1. Check that watchlist closes
+1. Open guildvendor
+1. Check that watchlist 3 opens
+1. Close guildvendor
+1. Check that watchlist closes
+1. Set setting different watchlist positions to on
+1. Set positions of watchlists
+1. Reload ui
+1. Open guildvendor and perform tests from above
+1. Check if the positions of the watchlists are correct
+
 ## Keybindings
 1. Test existing Keybindings
 1. Set new bindings
@@ -107,15 +153,3 @@
 ## Debug
 1. Disable debug messages
 1. Check if all messages are gone
-
-## Autoupdate
-1. Open watchlist and stocklist
-1. Transfer item from craftbag to inventory
-1. Check decreased amount in watchlist and stocklist
-1. Retransfer item to craftbag
-1. Check increased amount in watchlist and stocklist
-1. Open mail with attachment
-1. Take attachment
-1. Check increased amount in watchlist and stocklist
-1. Harvest item
-1. Check increased amount in watchlist and stocklist
