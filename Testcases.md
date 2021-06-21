@@ -8,7 +8,6 @@
 1. Install addon with minion
 
 ## Front-End
-***
 1. Set default settings
 
 ### Watchlist
@@ -62,7 +61,6 @@
 1. Alchemy schould be selected now
 
 ## Settings
-***
 1. Set defaults
 1. ReloadUI
 1. Check if defaults are saved
@@ -74,27 +72,37 @@
 1. Guildvendor watchlist must be disabeld
 1. Reverse this, Close after guildvendor stays off
 
-Defaults:
-* Show watchlist - ON
-* Open on guildvendor - OFF
-* Guildvendor watchlist - 1
-* Close after guildvendor - OFF
-* Autoheight watchlist - ON
-* Different watchlist positions - OFF
-* Background opacity - 0.5
-* Windowheight - 600
+> Defaults:
+> * Show watchlist - ON
+> * Open on guildvendor - OFF
+> * Guildvendor watchlist - 1
+> * Close after guildvendor - OFF
+> * Autoheight watchlist - ON
+> * Different watchlist positions - OFF
+> * Background opacity - 0.5
+> * Windowheight - 600
 
 ## Keybindings
-***
 1. Test existing Keybindings
 1. Set new bindings
 1. Test new bindings
 
 ## Slashcommands
-***
+
 1. Test commands
 
 ## Debug
-***
 1. Disable debug messages
 1. Check if all messages are gone
+
+## Autoupdate
+1. Open watchlist and stocklist
+1. Transfer item from craftbag to inventory
+1. Check decreased amount in watchlist and stocklist
+1. Retransfer item to craftbag
+1. Check increased amount in watchlist and stocklist
+1. Open mail with attachment
+1. Take attachment
+1. Check increased amount in watchlist and stocklist
+1. Harvest item
+1. Check increased amount in watchlist and stocklist
