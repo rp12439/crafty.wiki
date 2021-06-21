@@ -8,12 +8,26 @@
 ## Front-End
 ***
 ### Watchlist
+1. Move watchlist
 1. Insert items in watchlists
+1. Test if height is correct
+1. Test if scollbars appear
 1. Select different watchlists
-1. Close watchlist and reopen with close button
+1. Close watchlist with close button
+1. Open watchlist with setting
 1. Press reload and check in debug window if it was executed
-
-
+1. Open settings with settings button / Close settings
+1. Open stocklist with stocklist button / Close stocklist
+1. Activate setting "different watchlist positions"
+1. Choose positions for all watchlists
+1. Switch though watchlists
+1. ReloadUI
+1. Test watchlists positions
+1. Switch setting back to off
+1. Move Watchlists and check if position is fix
+1. Set setting "same height for all"
+1. Test if height is fixed for all
+1. 
 
 ### Stocklist
 
