@@ -4,6 +4,8 @@
 1. Check initial positioning
 1. Check default settings
 1. Check default Keybindings
+1. Uninstall addon
+1. Install addon with minion
 
 ## Front-End
 ***
@@ -27,7 +29,9 @@
 1. Move Watchlists and check if position is fix
 1. Set setting "same height for all"
 1. Test if height is fixed for all
-1. 
+1. Test setting "height"
+1. Test setting opacity
+
 
 ### Stocklist
 
