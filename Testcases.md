@@ -87,9 +87,22 @@
 1. Set new bindings
 1. Test new bindings
 
+> Bindings:
+> * Show/Hide Watchlist
+> * Show Watchlist 1
+> * Show Watchlist 2
+> * Show Watchlist 3
+> * Reload Stockamounts
+> * Debugmode on/off
+
 ## Slashcommands
 
 1. Test commands
+
+> Commands:
+> * /crafty - Toggle show/hide
+> * /craftydb - Toggle debugmode on/off
+> * /craftysettings - Open settings
 
 ## Debug
 1. Disable debug messages
