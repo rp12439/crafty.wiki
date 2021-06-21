@@ -118,10 +118,8 @@
 1. Check that watchlist switches to 3
 1. Close guildvendor
 1. Check that watchlist closes
-1. Open guildvendor
-1. Check that watchlist 3 opens
-1. Close guildvendor
-1. Check that watchlist closes
+1. Open watchlist with keybinding
+1. Check that watchlist 2 (your last manually selected one) opens
 1. Set setting different watchlist positions to on
 1. Set positions of watchlists
 1. Reload ui
