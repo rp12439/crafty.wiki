@@ -15,7 +15,6 @@
 1. Move watchlist
 1. Insert items in watchlists
 1. Test if height is correct
-1. Test if scollbars appear
 1. Select different watchlists
 1. Close watchlist with close button
 1. Open watchlist with setting
@@ -31,6 +30,7 @@
 1. Move Watchlists and check if position is fix
 1. Set setting "same height for all"
 1. Test if height is fixed for all
+1. Add more Items / Test if scollbars appear
 1. Test setting "height"
 1. Test setting opacity
 
