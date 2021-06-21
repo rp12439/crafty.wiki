@@ -9,6 +9,8 @@
 
 ## Front-End
 ***
+1. Set default settings
+
 ### Watchlist
 1. Move watchlist
 1. Insert items in watchlists
