@@ -13,14 +13,13 @@
 
 ### Watchlist
 1. Move watchlist
+1. Open stocklist with stocklist button / Close stocklist
 1. Insert items in watchlists
 1. Test if height is correct
 1. Select different watchlists
 1. Close watchlist with close button
 1. Open watchlist with setting
 1. Press reload and check in debug window if it was executed
-1. Open settings with settings button / Close settings
-1. Open stocklist with stocklist button / Close stocklist
 1. Activate setting "different watchlist positions"
 1. Choose positions for all watchlists
 1. Switch though watchlists
