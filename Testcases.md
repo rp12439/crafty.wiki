@@ -23,7 +23,8 @@
 1. Activate setting "different watchlist positions"
 1. Choose positions for all watchlists
 1. Switch though watchlists
-1. ReloadUI
+1. ReloadUI but note active watchlist
+1. Test if active watchlist is correct
 1. Test watchlists positions
 1. Switch setting back to off
 1. Move Watchlists and check if position is fix
@@ -32,9 +33,24 @@
 1. Add more Items / Test if scollbars appear
 1. Test setting "height"
 1. Test setting opacity
-
+1. Delete an item
+1. Undo the item
+1. Delte an item
+1. Switch to another watchlist
+1. Undo the item
 
 ### Stocklist
+1. Close stocklist with close button
+1. Open stocklist with stocklist button in watchlist
+1. Move watchlist and test anchored stocklist
+1. Move stocklist and test anchored move back
+1. Unanchor stocklist with anchor button
+1. Move stocklist in another position
+1. Reload UI
+1. Open stocklist
+1. Test if stocklist position is correct
+
+
 
 
 ### Typeselect
