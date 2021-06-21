@@ -49,12 +49,17 @@
 1. Reload UI
 1. Open stocklist
 1. Test if stocklist position is correct
-
-
-
+1. Anchor stocklist with anchor button
+1. Close/open watchlist
+1. Check if stocklist is still hidden
+1. Use Reloadbutton and check in log if action is executed
 
 ### Typeselect
-
+1. Select every type and check if marker is set
+1. Select type Jewelry
+1. Reload UI
+1. Open stocklist
+1. Alchemy schould be selected now
 
 ## Settings
 ***
