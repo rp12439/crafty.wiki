@@ -96,6 +96,10 @@
 1. Check increased amount in watchlist and stocklist
 1. Harvest item
 1. Check increased amount in watchlist and stocklist
+1. Buy item from craftingitem vendor
+1. Check increased amount in watchlist and stocklist
+1. Loot items from corpse
+1. Check increased amount in watchlist and stocklist
 
 ## Guildvendor
 1. Set settings to default
