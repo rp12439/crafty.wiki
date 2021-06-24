@@ -7,10 +7,11 @@
 
 ## ZIP
 
-1. Make new folder in crafty/versions/Crafty_vxxx for the new version
-1. Make new folder in the new versionfolder "Crafty"
+1. Make new folder "Crafty" in version folder
 1. Copy latest files (without eclipse project data) to the new Crafty folder
-1. Zip the version folder
+1. Zip the folder
+1. Rename the folder to Crafty_vxxx.zip
+1. Check if the folder Crafy is in the zip 
 
 ## EOSUI
 
