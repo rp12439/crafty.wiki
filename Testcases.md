@@ -53,6 +53,20 @@
 1. Check if stocklist is still hidden
 1. Use Reloadbutton and check in log if action is executed
 
+### Sorting
+For watchlist and stocklist do
+1. Test all 4 sortorders
+1. Set sortorder name down
+1. ReloadUI
+1. Check if sortorder is still name down
+1. Set sortorder amount down
+1. ReloadUI
+1. Check if sortorder is still amount down
+1. Select sortorder name
+1. Check if sortorder is up (default sortorder)
+1. Select sortorder amount
+1. Check if sortoder is up (default sortoder)
+
 ### Typeselect
 1. Select every type and check if marker is set
 1. Select type Jewelry
