@@ -95,6 +95,7 @@ For watchlist and stocklist do
 > * Different watchlist positions - OFF
 > * Background opacity - 0.5
 > * Windowheight - 600
+> * Accountwide settings - OFF
 
 ## Autoupdate
 1. Open watchlist and stocklist
