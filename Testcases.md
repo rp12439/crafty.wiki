@@ -74,29 +74,6 @@ For watchlist and stocklist do
 1. Open stocklist
 1. Alchemy schould be selected now
 
-## Settings
-1. Set defaults
-1. ReloadUI
-1. Check if defaults are saved
-1. Set reverse default values
-1. ReloadUI
-1. Check if new values are saved (see below)
-1. Set Open on guildvendor to off
-1. Close after guildvendor must now be off and disabled
-1. Guildvendor watchlist must be disabeld
-1. Reverse this, Close after guildvendor stays off
-
-> Defaults:
-> * Show watchlist - ON
-> * Open on guildvendor - OFF
-> * Guildvendor watchlist - 1
-> * Close after guildvendor - OFF
-> * Autoheight watchlist - ON
-> * Different watchlist positions - OFF
-> * Background opacity - 0.5
-> * Windowheight - 600
-> * Accountwide settings - OFF
-
 ## Autoupdate
 1. Open watchlist and stocklist
 1. Transfer item from craftbag to inventory
@@ -155,7 +132,48 @@ For watchlist and stocklist do
 1. Open watchlist with keybinding
 1. Check that watchlist 2 opens
 
+## Minimized mode
+1. Set min mode for watchlist 1
+1. Switch between watchlists with keybindings
+1. Set min mode for watchlist 2
+1. Reload ui
+1. Switch between watchlists with keybindings
 
+## Tooltips
+1. Check format of tooltips for different itemtypes (left side)
+1. Open Stocklist
+1. Check position of tooltips in stocklist (left)
+1. Check position of tooltips in watchlist (right)
+1. Switch between watchlists
+1. Check positions of tooltips
+1. Undock stocklist
+1. Check position of tooltips in watchlist (left)
+1. Swtich between watchlists
+1. Check positions
+
+## Settings
+1. Set defaults
+1. ReloadUI
+1. Check if defaults are saved
+1. Set reverse default values
+1. ReloadUI
+1. Check if new values are saved (see below)
+1. Set Open on guildvendor to off
+1. Close after guildvendor must now be off and disabled
+1. Guildvendor watchlist must be disabeld
+1. Reverse this, Close after guildvendor stays off
+
+> Defaults:
+> * Show watchlist - ON
+> * Open on guildvendor - OFF
+> * Guildvendor watchlist - 1
+> * Close after guildvendor - OFF
+> * Autoheight watchlist - ON
+> * Different watchlist positions - OFF
+> * Background opacity - 0.5
+> * Windowheight - 600
+> * Enable tooltips - ON
+> * Accountwide settings - OFF
 
 ## Keybindings
 1. Test existing Keybindings
