@@ -4,6 +4,7 @@
 1. Copy latest files (without eclipse project data) to git folder
 1. Commit files
 1. Make new git release version vx.xx
+1. Make new git branch for new version
 
 ## ZIP
 
