@@ -14,6 +14,11 @@
 1. Rename the folder to Crafty_vxxx.zip
 1. Check if the folder Crafy is in the zip 
 
+## AddOn merchandise
+
+1. Make new screenshots
+1. Make new videos
+
 ## EOSUI
 
 1. Manage AddOn
