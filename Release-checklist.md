@@ -13,6 +13,7 @@
 1. Zip the folder
 1. Rename the folder to Crafty_vxxx.zip
 1. Check if the folder Crafy is in the zip 
+1. Delete Crafty folder
 
 ## AddOn merchandise
 
