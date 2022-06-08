@@ -5,6 +5,7 @@
 1. Commit files
 1. Make new git release version vx.xx
 1. Make new git branch for new version
+
 ![image](https://user-images.githubusercontent.com/86108054/172585870-73061f54-cf28-4d1c-9506-7774c922d2c8.png)
 
 
