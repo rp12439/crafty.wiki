@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/86108054/194951934-5420ece3-b4e6-4a83-93ce-64e519006241.png)
+<img width="512" alt="logo1024" src="https://user-images.githubusercontent.com/86108054/194952002-f3b532db-ecb8-4a6f-8bea-d7774126a928.png">
 
 # CRAFTY Stocklist - ESO Addon - The stock watchlist for your crafting profession
 
